@@ -1,0 +1,29 @@
+<h1>Name : {{name}}</h1> <input type="text" #abc><button (click)="updateData(abc.value, 12)">Update Name</button>
+{{title()}}
+<input type="text" value="{{name}}" />
+
+<button [disabled]="btnDisable">{{ btnDisable ? "Disabled" : "Enabled" }}</button>  
+<button  (click)="toogleBtn()">Toggle</button>  
+<img [src]="url" width="20" />
+
+<app-profile></app-profile>
+
+<h1>Events</h1>
+Input: <input type="text" (input)="handleEvent($event.type)"> <br />
+Change: <input type="text" (change)="handleEvent($event.type)"><br />
+<button (click)="handleEvent($event.type)">Click</button><br />
+<select name="" (change)="handleEvent($event.type)" id="">
+    <option value="">car</option>
+    <option value="">bike</option>
+    <option value="">mobile</option>
+</select><br />
+Blur: <input type="text" (blur)="handleEvent($event.type)"><br />
+Focus: <input type="text" (focus)="handleEvent($event.type)">
+<div (mouseleave)="handleEvent($event.type)" class="div1">MouseLeave</div><br />
+<div (mouseenter)="handleEvent($event.type)"  class="div2">MouseEnter</div><br />
+
+Counter:
+<button (click)="counter('minus')" >-</button> 
+<span> {{count}} </span> 
+<button (click)="counter('plus')" >+</button> <br />
+
